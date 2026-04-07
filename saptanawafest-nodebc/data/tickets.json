@@ -1,0 +1,82 @@
+[
+  {
+    "id": "SNF-E29X9H8N",
+    "name": "Ardhya",
+    "email": "adeardhya@gmail.com",
+    "phone": "082127711194",
+    "type": "VIP",
+    "orderedAt": "2026-04-07T07:36:10.565Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T08:33:26.678Z"
+  },
+  {
+    "id": "SNF-9LBZJDJT",
+    "name": "zhons",
+    "email": "adeardhya@gmail.com",
+    "phone": "0872323143",
+    "type": "Regular",
+    "orderedAt": "2026-04-07T08:40:33.516Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T08:42:01.990Z"
+  },
+  {
+    "id": "SNF-TNNBQ6UN",
+    "name": "Ardhya Ulhaq",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082127711194",
+    "type": "VIP",
+    "orderedAt": "2026-04-07T09:40:48.968Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T18:51:04.435Z"
+  },
+  {
+    "id": "SNF-TBY5MAQJ",
+    "name": "James Prouds",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082127711194",
+    "type": "VIP",
+    "orderedAt": "2026-04-07T09:53:55.027Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T18:51:02.665Z"
+  },
+  {
+    "id": "SNF-HXRL6EYL",
+    "name": "James Prouds",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082127711194",
+    "type": "Regular",
+    "orderedAt": "2026-04-07T18:29:06.543Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T18:51:00.630Z"
+  },
+  {
+    "id": "SNF-6CE78NGW",
+    "name": "James Prouds",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082127711194",
+    "type": "VIP",
+    "orderedAt": "2026-04-07T18:36:15.070Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T18:50:56.664Z"
+  },
+  {
+    "id": "SNF-RBSXUVR3",
+    "name": "Ardhya Ulhaq",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082127711194",
+    "type": "Regular",
+    "orderedAt": "2026-04-07T19:07:52.124Z",
+    "checkedIn": true,
+    "checkedInAt": "2026-04-07T19:10:44.437Z"
+  },
+  {
+    "id": "SNF-AQQSMWVZ",
+    "name": "Ardhya Ulhaq",
+    "email": "adeardhyaulhaq@gmail.com",
+    "phone": "082125849658",
+    "type": "VIP",
+    "orderedAt": "2026-04-07T19:11:07.644Z",
+    "checkedIn": false,
+    "checkedInAt": null
+  }
+]
