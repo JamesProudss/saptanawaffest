@@ -569,7 +569,6 @@ function renderValidate(app) {
             <div class="type-pill ${isVIP ? 'pill-vip' : 'pill-regular'}">${ticket.type} PASS</div>
           </div>
           <div class="info-rows">
-            <div class="info-row"><div class="ir-label">Nama</div><div class="ir-val">${ticket.name}</div></div>
             <div class="info-row"><div class="ir-label">Email</div><div class="ir-val" style="font-size:0.76rem">${ticket.email}</div></div>
             <div class="info-row"><div class="ir-label">Event</div><div class="ir-val">SAPTANAWAFEST 2026</div></div>
             <div class="info-row"><div class="ir-label">Tanggal</div><div class="ir-val">15 April 2026</div></div>
