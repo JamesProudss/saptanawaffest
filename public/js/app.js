@@ -400,7 +400,6 @@ function renderTicket(app) {
           <div class="tt-date"><span class="lbl">DATE</span> RABU, 15 APRIL 2026</div>
           <div class="tt-time"><span class="lbl">TIME</span> 03 00 PM</div>
           <div class="tt-venue"><span class="lbl">VENUE</span> BANDUNG, JAWA BARAT</div>
-          // <div class="tt-name-holder"><span class="lbl">HOLDER</span> ${ticket.name.toUpperCase()}</div>
         </div>
       </div>
 
